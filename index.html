@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CeramicasMelendres</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Nunito:wght@300;400;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+
+  <nav>
+    <div class="nav-logo">
+      <img src="imagenes/ico/2.png" alt="Icono" class="logo-icon">
+      <span>Ceramicas Walter</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre mí</a></li>
+      <li><a href="#productos">Productos</a></li>
+      <li><a href="#cursos">Cursos</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#premios">Premios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero"
+    style="background-image: url('imagenes/galeria/portada.png'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="hero-deco deco1"></div>
+    <div class="hero-deco deco2"></div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Cada pieza cuenta una historia, arte hecho a mano ✦</div>
+      <h1>
+        <img src="imagenes/ico/1.png" alt="Cerámicas Melendres - Arte en cerámica">
+      </h1>
+      <p></p>
+      <div class="hero-btns">
+        <a href="#productos" class="btn-primary">Ver Productos</a>
+        <a href="#cursos" class="btn-secondary">Mis Cursos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="section-label">✦ Mi historia</div>
+      <h2 class="section-title">El artesano detrás de cada pieza</h2>
+      <div class="sobre-grid">
+        <div class="sobre-img-wrap">
+          <div class="sobre-img">
+            <div class="img-placeholder">
+              <img src="imagenes/galeria/0.jpg" alt="Descripción de la imagen" class="icon-big">
+            </div>
+          </div>
+          <div class="accent-block">20+<br><span style="font-size:0.7rem;font-family:Nunito;font-weight:400">años</span>
+          </div>
+        </div>
+        <div class="sobre-text">
+          <h3>Hola!</h3>
+          <p>Mi nombre es Walter Melendres, y soy el creador de los Tilinchos, una expresión artística en miniatura que
+            lleva la esencia de los Andes a cada rincón del planeta. Mi historia no comienza en un taller formal, sino
+            en mi pueblo natal, Jesús de Machaca, donde la necesidad se convirtió en el motor de mi creatividad. Al no
+            tener juguetes de niño, aprendí de mis padres —expertos ceramistas— el oficio de moldear la tierra,
+            fabricando mis propios compañeros de juego con mis propias manos</p>
+          <p>Lo que inició como la fabricación de mis propios juguetes en la infancia, evolucionó en una producción de
+            exportación que conquista mercados en Europa y Estados Unidos. Mi especialidad son los nacimientos en
+            miniatura, piezas que elaboro los 365 días del año con un compromiso inquebrantable por el detalle y la
+            cultura boliviana.</p>
+          <div class="stats-row">
+            <div class="stat">
+              <div class="stat-num">+500</div>
+              <div class="stat-label">Piezas creadas</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">+200</div>
+              <div class="stat-label">Alumnos formados</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">12</div>
+              <div class="stat-label">Premios ganados</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section class="productos" id="productos">
+    <div class="container">
+      <div class="section-label">✦ Tienda artesanal</div>
+      <h2 class="section-title">Mis creaciones</h2>
+      <p class="section-subtitle">Cada pieza es única, hecha a mano con arcilla natural y técnicas tradicionales
+        bolivianas.</p>
+      <div class="prod-grid">
+        <div class="prod-card">
+          <div class="prod-img" style="background: linear-gradient(135deg, #FAEEDA, #E8A630);">
+            <img src="imagenes/productos/ceramica 1.jpg" alt="Descripción de la imagen" class="icon-big">
+            <span class="prod-badge">Destacado</span>
+          </div>
+          <div class="prod-info">
+            <h4>Jarrón decorativo andino</h4>
+            <p>Jarrón tallado a mano con motivos andinos en arcilla roja.</p>
+            <div class="prod-footer">
+              <span class="prod-price">Bs. 350</span>
+              <button class="btn-small">Consultar</button>
+            </div>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img" style="background: linear-gradient(135deg, #E1F5EE, #4A7C59);">
+            <img src="imagenes/productos/ceramica 10.jpg" alt="Descripción de la imagen" class="icon-big">
+          </div>
+          <div class="prod-info">
+            <h4>Set de decoracion</h4>
+            <p>Juego de 4 estatuillas esmaltadas en verde botella.</p>
+            <div class="prod-footer">
+              <span class="prod-price">Bs. 480</span>
+              <button class="btn-small">Consultar</button>
+            </div>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img" style="background: linear-gradient(135deg, #FAECE7, #C1440E);">
+            <img src="imagenes/productos/ceramica 11.jpg" alt="Descripción de la imagen" class="icon-big">
+            <span class="prod-badge">Nuevo</span> <!-- es par poner las pestañitas-->
+          </div>
+          <div class="prod-info">
+            <h4>Decorativo</h4>
+            <p>Cerámica de almacenamiento con diseño floral pintado a mano.</p>
+            <div class="prod-footer">
+              <span class="prod-price">Bs. 290</span>
+              <button class="btn-small">Consultar</button>
+            </div>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img" style="background: linear-gradient(135deg, #E6F1FB, #2B6CA8);">
+            <img src="imagenes/productos/ceramica 12.jpg" alt="Descripción de la imagen" class="icon-big">
+          </div>
+          <div class="prod-info">
+            <h4>Plato decorativo</h4>
+            <p>Plato artesanal con espirales geométricas en azul cobalto.</p>
+            <div class="prod-footer">
+              <span class="prod-price">Bs. 220</span>
+              <button class="btn-small">Consultar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURSOS -->
+  <section class="cursos" id="cursos">
+    <div class="container">
+      <div class="section-label">✦ Talleres y cursos</div>
+      <h2 class="section-title">Aprende el arte de la cerámica</h2>
+      <p class="section-subtitle">Cursos para todos los niveles. Ven a ensuciarte las manos y descubrir tu lado
+        creativo.</p>
+
+      <div class="cursos-grid">
+
+        <!-- Curso 1 -->
+        <div class="curso-card">
+          <div class="curso-flyer-placeholder"
+            style="background: linear-gradient(135deg, rgba(232,166,48,0.25), rgba(193,68,14,0.35));">
+            <img src="imagenes/talleres/talleres.jpg" alt="Descripción de la imagen" class="icon-big">
+          </div>
+          <!-- Para poner tu imagen real: <img src="tu-imagen.jpg" class="curso-flyer" alt="Flyer Principiantes"> -->
+          <div class="curso-body">
+            <h4>Cerámica para Principiantes</h4>
+            <p>Aprende los fundamentos del torno, técnicas de pellizco y colombín. Ideal para quienes nunca han tocado
+              la arcilla.</p>
+            <div class="curso-meta">
+              <span class="meta-tag">8 clases</span>
+              <span class="meta-tag">Fines de semana</span>
+              <span class="meta-tag highlight">Bs. 650</span>
+            </div>
+            <a class="yt-btn" href="#" target="_blank">
+              <svg class="yt-icon" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8z" />
+                <polygon points="9.6,15.6 15.8,12 9.6,8.4" fill="#FF0000" />
+              </svg>
+              Ver en YouTube
+            </a>
+          </div>
+        </div>
+
+        <!-- Curso 2 -->
+        <div class="curso-card">
+          <div class="curso-flyer-placeholder"
+            style="background: linear-gradient(135deg, rgba(232,166,48,0.25), rgba(193,68,14,0.35));">
+            <img src="imagenes/talleres/talleres 2.jpg" alt="Descripción de la imagen" class="icon-big">
+          </div>
+          <div class="curso-body">
+            <h4>Torno y Esmaltado</h4>
+            <p>Domina el torno alfarero y aprende técnicas de esmaltado para dar vida y color a tus piezas.</p>
+            <div class="curso-meta">
+              <span class="meta-tag">12 clases</span>
+              <span class="meta-tag">Martes y jueves</span>
+              <span class="meta-tag highlight">Bs. 950</span>
+            </div>
+            <a class="yt-btn" href="https://www.youtube.com/" target="_blank">
+              <svg class="yt-icon" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8z" />
+                <polygon points="9.6,15.6 15.8,12 9.6,8.4" fill="#FF0000" />
+              </svg>
+              Ver en YouTube
+            </a>
+          </div>
+        </div>
+
+        <!-- Curso 3 -->
+        <div class="curso-card">
+          <div class="curso-flyer-placeholder"
+            style="background: linear-gradient(135deg, rgba(232,166,48,0.25), rgba(193,68,14,0.35));">
+            <img src="imagenes/talleres/talleres.jpg" alt="Descripción de la imagen" class="icon-big">
+          </div>
+          <div class="curso-body">
+            <h4>Cerámica Avanzada</h4>
+            <p>Para quienes quieren llevar su arte al siguiente nivel: técnicas japonesas, raku, esculturas complejas y
+              más.</p>
+            <div class="curso-meta">
+              <span class="meta-tag">16 clases</span>
+              <span class="meta-tag">Personalizado</span>
+              <span class="meta-tag highlight">Bs. 1.400</span>
+            </div>
+            <a class="yt-btn" href="https://www.youtube.com/" target="_blank">
+              <svg class="yt-icon" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8z" />
+                <polygon points="9.6,15.6 15.8,12 9.6,8.4" fill="#FF0000" />
+              </svg>
+              Ver en YouTube
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- GALERÍA -->
+  <section class="galeria" id="galeria">
+    <div class="container">
+      <div class="section-label">✦ Galería</div>
+      <h2 class="section-title">Mi trabajo en imágenes</h2>
+      <p class="section-subtitle">Un vistazo a algunas de mis piezas favoritas y momentos del taller.</p>
+      <div class="gallery-grid">
+        <div class="gallery-item big" style="background: linear-gradient(135deg, #E8A630, #C1440E);">
+          <img src="imagenes/galeria/7.jpg" alt="Descripción de la imagen" class="icon-big">
+        </div>
+        <div class="gallery-item" style="background: linear-gradient(135deg, #4A7C59, #2d5a3d);">
+          <img src="imagenes/galeria/10.jpg" alt="Descripción de la imagen" class="icon-big">
+        </div>
+        <div class="gallery-item" style="background: linear-gradient(135deg, #2B6CA8, #185FA5);">
+          <img src="imagenes/galeria/20.jpg" alt="Descripción de la imagen" class="icon-big">
+        </div>
+        <div class="gallery-item" style="background: linear-gradient(135deg, #D4763B, #5C3A1E);">
+          <img src="imagenes/galeria/19.jpg" alt="Descripción de la imagen" class="icon-big">
+        </div>
+        <div class="gallery-item" style="background: linear-gradient(135deg, #A32D2D, #E24B4A);">
+          <img src="imagenes/galeria/2.jpg" alt="Descripción de la imagen" class="icon-big">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECONOCIMIENTOS -->
+  <section class="reconocimientos" id="premios">
+    <div class="container">
+      <div class="section-label">✦ Prensa y menciones</div>
+      <h2 class="section-title">Reconocimientos</h2>
+      <p class="section-subtitle">El fruto de años de dedicación y pasión por el arte ceramista.</p>
+
+      <div class="recono-grid">
+        <div class="recono-card" onclick="abrirLightbox(this)">
+          <img src="imagenes/revistas/1.jpg" alt="La Prensa - Enero 2025" class="recono-img">
+          <div class="recono-overlay">
+            <span class="recono-zoom">🔍</span>
+            <h4>La Prensa</h4>
+            <div class="recono-year">Enero 2025</div>
+          </div>
+        </div>
+        <div class="recono-card" onclick="abrirLightbox(this)">
+          <img src="imagenes/revistas/2.jpg" alt="Revista Cultural" class="recono-img">
+          <div class="recono-overlay">
+            <span class="recono-zoom">🔍</span>
+            <h4>Revista Cultural</h4>
+            <div class="recono-year">2024</div>
+          </div>
+        </div>
+        <div class="recono-card" onclick="abrirLightbox(this)">
+          <img src="imagenes/revistas/3.jpg" alt="Periódico Nacional" class="recono-img">
+          <div class="recono-overlay">
+            <span class="recono-zoom">🔍</span>
+            <h4>Periódico Nacional</h4>
+            <div class="recono-year">2023</div>
+          </div>
+        </div>
+        <div class="recono-card" onclick="abrirLightbox(this)">
+          <img src="imagenes/revistas/4.jpg" alt="El Deber" class="recono-img">
+          <div class="recono-overlay">
+            <span class="recono-zoom">🔍</span>
+            <h4>El Deber</h4>
+            <div class="recono-year">2022</div>
+          </div>
+        </div>
+        <div class="recono-card" onclick="abrirLightbox(this)">
+          <img src="imagenes/revistas/5.jpg" alt="Bolivia Arte" class="recono-img">
+          <div class="recono-overlay">
+            <span class="recono-zoom">🔍</span>
+            <h4>Bolivia Arte</h4>
+            <div class="recono-year">2021</div>
+          </div>
+        </div>
+        <div class="recono-card" onclick="abrirLightbox(this)">
+          <img src="imagenes/revistas/6.jpg" alt="Página Siete" class="recono-img">
+          <div class="recono-overlay">
+            <span class="recono-zoom">🔍</span>
+            <h4>Página Siete</h4>
+            <div class="recono-year">2020</div>
+          </div>
+        </div>
+        <div class="recono-card" onclick="abrirLightbox(this)">
+          <img src="imagenes/revistas/7.jpg" alt="Página Siete" class="recono-img">
+          <div class="recono-overlay">
+            <span class="recono-zoom">🔍</span>
+            <h4>Página Siete</h4>
+            <div class="recono-year">2020</div>
+          </div>
+        </div>
+        <div class="recono-card" onclick="abrirLightbox(this)">
+          <img src="imagenes/revistas/8.jpg" alt="Página Siete" class="recono-img">
+          <div class="recono-overlay">
+            <span class="recono-zoom">🔍</span>
+            <h4>Página Siete</h4>
+            <div class="recono-year">2020</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="cerrarLightbox()">
+      <button class="lightbox-close" onclick="cerrarLightbox()">✕</button>
+      <img src="" alt="" class="lightbox-img" id="lightbox-img">
+    </div>
+  </section>
+
+  <!-- REDES SOCIALES -->
+  <section class="redes" id="redes">
+    <div class="container" style="text-align:center">
+      <div class="section-label">✦ Sígueme</div>
+      <h2 class="section-title">Redes sociales</h2>
+      <p class="section-subtitle" style="color:rgba(255,255,255,0.7); margin: 0 auto 2rem;">
+        Sigue mi trabajo, procesos y novedades. ¡Me encantaría verte por ahí!
+      </p>
+      <div class="redes-grid">
+
+        <a class="red-card" href="https://www.facebook.com/share/1JMsMjncg5/" target="_blank" rel="noopener">
+          <img src="imagenes/redes/negocio.jpg" alt="Ceramicas Walter Bolivia" class="red-bg">
+          <div class="red-logo-wrap" style="background:#1877F2">
+            <svg class="red-svg" viewBox="0 0 24 24" fill="white">
+              <path
+                d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.235 2.686.235v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.268h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z" />
+            </svg>
+          </div>
+          <div class="red-info">
+            <div class="red-name">Ceramicas Walter Bolivia</div>
+            <div class="red-handle">Negocio · Tienda</div>
+            <div class="red-cta">Visitar →</div>
+          </div>
+        </a>
+
+        <a class="red-card" href="https://www.facebook.com/share/18Qu6rSfsN/" target="_blank" rel="noopener">
+          <img src="imagenes/redes/perfil_personall.jpg" alt="Walter Melendres" class="red-bg">
+          <div class="red-logo-wrap" style="background:#1877F2">
+            <svg class="red-svg" viewBox="0 0 24 24" fill="white">
+              <path
+                d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.235 2.686.235v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.268h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z" />
+            </svg>
+          </div>
+          <div class="red-info">
+            <div class="red-name">Walter Melendres</div>
+            <div class="red-handle">Perfil personal</div>
+            <div class="red-cta">Visitar →</div>
+          </div>
+        </a>
+
+        <a class="red-card" href="https://www.tiktok.com/@walter.melendres_of" target="_blank" rel="noopener">
+          <img src="imagenes/redes/perfil_personall.jpg" alt="TikTok Walter Melendres" class="red-bg">
+          <div class="red-logo-wrap" style="background:#010101">
+            <svg class="red-svg" viewBox="0 0 24 24" fill="white">
+              <path
+                d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.53V6.77a4.85 4.85 0 01-1.01-.08z" />
+            </svg>
+          </div>
+          <div class="red-info">
+            <div class="red-name">Walter Melendres</div>
+            <div class="red-handle">@walter.melendres_of</div>
+            <div class="red-cta">Ver videos →</div>
+          </div>
+        </a>
+
+        <a class="red-card" href="https://www.instagram.com/walter.melendres.of" target="_blank" rel="noopener">
+          <img src="imagenes/redes/perfil_personall.jpg" alt="Instagram Walter Melendres" class="red-bg">
+          <div class="red-logo-wrap"
+            style="background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285AEB 90%)">
+            <svg class="red-svg" viewBox="0 0 24 24" fill="white">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+            </svg>
+          </div>
+          <div class="red-info">
+            <div class="red-name">Walter Melendres</div>
+            <div class="red-handle">@walter.melendres.of</div>
+            <div class="red-cta">Ver fotos →</div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+  <!-- CONTACTO -->
+  <section class="contacto" id="contacto">
+    <div class="container">
+      <div class="section-label">✦ Hablemos</div>
+      <h2 class="section-title">Contáctame</h2>
+      <p class="section-subtitle">¿Tienes una pieza en mente? ¿Quieres inscribirte a un curso? ¡Escríbeme!</p>
+      <div class="contacto-grid">
+
+        <div class="contact-form">
+          <h3>Envíame un mensaje</h3>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="nombre">Tu nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="¿Cómo te llamas?" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+            </div>
+            <div class="form-group">
+              <label for="consulta">¿En qué te puedo ayudar?</label>
+              <select id="consulta" name="consulta">
+                <option>Consulta sobre un producto</option>
+                <option>Inscripción a curso</option>
+                <option>Pedido personalizado</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Cuéntame qué necesitas..." required></textarea>
+            </div>
+            <button type="submit" class="btn-form">✉️ Enviar mensaje</button>
+            <div id="form-status" style="margin-top:1rem; font-size:0.9rem; text-align:center; min-height:1.2rem;">
+            </div>
+          </form>
+        </div>
+
+        <div class="contact-info">
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div class="info-text">
+              <h4>Taller</h4>
+              <p>La Paz, Bolivia<br>Tu dirección aquí</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div class="info-text">
+              <h4>Teléfono</h4>
+              <p>+591 XXX XXXX</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">✉️</div>
+            <div class="info-text">
+              <h4>Correo</h4>
+              <p>ceramicasmelendres@gmail.com</p>
+            </div>
+          </div>
+          <a href="https://wa.me/591XXXXXXXX" class="whatsapp-btn" target="_blank" rel="noopener">
+            💬 Escribir por WhatsApp
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 <span>Ceramicas Melendres</span> — Hecho con ❤️ y arcilla en La Paz, Bolivia</p>
+  </footer>
+  <script src="js/script.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+
+</html>
